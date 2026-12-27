@@ -48,7 +48,7 @@ cp templates/routine-pack-v1/feature_list.json \
 ## 하루에 쓰는 순서
 
 1. 작업 하나를 시키기 전에 `intent_sheet.md`를 채웁니다. ([챕터 7](https://habix.ai/playbook/harness-engineering/ch07-stop-ai-from-overreaching))
-2. 새 세션을 열면 `CLAUDE.md`, `progress.md`, `feature_list.json` 순서로 한 문서씩 읽힙니다. ([챕터 6](https://habix.ai/playbook/harness-engineering/ch06-five-minute-briefing))
+2. 새 세션을 열면 `CLAUDE.md`, `progress.md`, `feature_list.json` 순서로 한 문서씩, 한 줄씩 차례로 읽힙니다. ([챕터 6](https://habix.ai/playbook/harness-engineering/ch06-five-minute-briefing))
 3. 작업 중에는 `feature_list.json`의 `state`를 검증 결과로만 바꿉니다. ([챕터 8](https://habix.ai/playbook/harness-engineering/ch08-feature-list-changes-everything))
 4. 세션을 닫기 5분 전에 `progress.md` 5칸을 채우고 `session-end-checklist.md`를 훑습니다. ([챕터 5](https://habix.ai/playbook/harness-engineering/ch05-leave-notes-for-tomorrow), [챕터 12](https://habix.ai/playbook/harness-engineering/ch12-clean-exit))
 
