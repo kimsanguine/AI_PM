@@ -4,7 +4,7 @@ description: "소크라틱 질문 기반 PRD 생성 — PM의 가정을 도전�
 when_to_use: "PRD 작성, PRD 생성, 기능 정의, 제품 요구사항, 기능 기획, feature spec"
 version: 1.0
 created: 2026-02-25
-author: Sanguine Kim (kimsanguine@gmail.com)
+author: Sanguine Kim
 changelog:
   - "2026-02-25: v1.0 초기 버전. 소크라틱 6단계 프로세스, HITL 설계, Rules 정의"
 ---
