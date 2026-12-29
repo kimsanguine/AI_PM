@@ -329,5 +329,4 @@ Terminal 입력:
 > **© 2026 김생근 (Sanguine Kim)** | AI Agent Lead & AI Tutor
 > 본 자료는 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) 라이선스를 따릅니다.
 > 교육·학술 목적 자유 이용 가능 | 상업적 이용 시 별도 라이선스 필요
-> 강의·기업 교육·상업적 활용 문의: kimsanguine@gmail.com
 ```
